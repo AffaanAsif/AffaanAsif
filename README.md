@@ -1,58 +1,86 @@
-<h1 align="center">Muhammad Affaan Asif</h1>
+<div align="center">
 
-<p align="center">
-  Computer Science student in Lahore, Pakistan.<br>
-  Learning offensive security and AI red teaming, and building it all in public.
-</p>
+# Muhammad Affaan Asif
 
-<p align="center">
-  <a href="https://affaanasif.vercel.app">Portfolio</a> &middot;
-  <a href="https://www.linkedin.com/in/muhammad-affaan-asif-994485258/">LinkedIn</a>
-</p>
+**Computer Science student &middot; Offensive security &middot; AI red teaming**
 
-About
+Lahore, Pakistan
 
-I am a first-year Computer Science student. I learn the fundamentals at university and push further on my own at home, with one long-term aim: a career in security at a top technology company, and graduate study in AI security after my bachelor's.
+[![Portfolio](https://img.shields.io/badge/Portfolio-affaanasif.vercel.app-2ea44f?style=flat-square)](https://affaanasif.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Affaan%20Asif-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-affaan-asif-994485258/)
 
-I use AI and 3D web technologies to bridge complex ideas and human-centered design, and I care about how systems fail as much as how they work.
+</div>
 
-What I am working on now
+---
 
-Area	Where I am
-Current target	Command injection: how it works, and solving the related challenges
-Linux and systems	pwn.college, working through the Linux Luminarium dojo (about half done)
-Web security	Fundamentals of web application security
-Programming	CS50 and Python
-Math for ML	MIT linear algebra, single-variable and multivariable calculus
-Machine learning	Neural networks, built up from the basics
+## About
 
-Everything above feeds one goal: AI red teaming and the wider security field. The full two-year plan is on my portfolio.
+I study Computer Science and spend my time learning how systems are attacked and defended. I learn by doing: wargames, labs and courses first, then I write down what I understood.
 
-Projects
+My goal is a career in security at a leading technology company, followed by graduate study in AI security.
 
-	•	Host-Based Anomaly Detection System (C++): real-time Linux monitoring that detects brute-force login attempts and flags unauthorized logins.
-	•	Archangel (React, TypeScript, Express, Tailwind CSS): a dark, cinematic full-stack site that acts as the digital command center for a remote software agency.
-	•	Project Hail Mary (React, Three.js, GLSL): a handcrafted 3D web experience built from mathematical geometry, with custom shaders and spring physics.
-	•	Geopoliticoo: a chatbot that integrates the Claude, GPT and Gemini APIs.
+## At a glance
 
-Link each project above to its own repository once its README is ready.
+| Courses and certificates | Wargames | GPA | English |
+|:---:|:---:|:---:|:---:|
+| **9** completed | **OverTheWire Bandit** completed | **3.59 / 4.00** | **IELTS 7.5** (C1) |
 
-Security portfolio
+Honhaar Scholarship recipient (full tuition, Government of Punjab).
 
-I am publishing my labs, write-ups and notes in one place as I go: security-portfolio (see the pinned repositories). After I reach my goals, I will turn what I learned into free guides and research papers for people who do not know where to start.
+---
 
-Tools and languages
+## Completed
 
-C++ C Python SQL TypeScript React Linux Kali Linux WSL Git
+### OverTheWire: Bandit
 
-Certifications and courses
+Bandit is a beginner wargame played over SSH in a real Linux shell. Every level hides the password for the next one, so the only way forward is to understand the tools. It covered:
 
-	•	Google Cybersecurity Certificate
-	•	CCNA, Linux for Hackers and Python for Hackers (NetworkChuck)
-	•	CS50x (Harvard) and Python for Everybody
-	•	Google AI Essentials
-	•	Anthropic: AI Capabilities and Limitations, and Claude 101
+- **Linux command line:** moving around, reading hidden and oddly named files, and searching with `find`, `grep`, `sort` and `uniq`
+- **Permissions:** users, groups, file ownership and setuid binaries
+- **Remote access:** SSH, including key-based login
+- **Encoding and compression:** base64, ROT13, hex dumps, `tar`, `gzip` and `bzip2`
+- **Networking:** `nc`, `openssl s_client` and port scanning with `nmap`
+- **Automation:** reading cron jobs and writing small shell scripts
+- **Git and restricted shells:** finding secrets in history and escaping limited environments
 
-Languages
+### Courses and certificates
 
-English (IELTS 7.5, C1) and Urdu (native).
+| Course | What it taught me |
+|---|---|
+| **Google Cybersecurity Certificate** | Security fundamentals, risk and incident response, plus Linux, SQL and Python for security work |
+| **CCNA** (NetworkChuck) | Networking fundamentals: addressing, switching, routing and network services |
+| **Linux for Hackers** (NetworkChuck) | The Linux command line from a security point of view |
+| **Python for Hackers** (NetworkChuck) | Python scripting for security tasks |
+| **CS50x** (Harvard) | Computer science foundations: algorithms, memory, C, Python, SQL and the web |
+| **Python for Everybody** | Python basics: data structures, files and web data |
+| **Google AI Essentials** | Using AI tools effectively and responsibly |
+| **AI Capabilities and Limitations** (Anthropic) | What language models can and cannot do reliably |
+| **Claude 101** (Anthropic) | Working with a large language model in practice |
+
+---
+
+## In progress
+
+| Area | Where I am |
+|---|---|
+| **Linux and systems** | pwn.college, Linux Luminarium dojo (about half done) |
+| **Web security** | Web application security fundamentals, with command injection as my current target |
+| **Math for machine learning** | MIT linear algebra, single-variable calculus and multivariable calculus |
+| **Machine learning** | Neural networks, built up from the basics |
+| **Programming** | CS50 and Python, going deeper |
+
+## Next
+
+Publish my notes and write-ups, then continue toward AI red teaming. The full two-year plan is on my [portfolio](https://affaanasif.vercel.app).
+
+---
+
+## Tools and languages
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
