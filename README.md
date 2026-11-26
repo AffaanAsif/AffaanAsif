@@ -1,87 +1,58 @@
-# Muhammad Affaan Asif
-
-<p align="left">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Google+Sans&weight=600&size=20&duration=3000&pause=1000&color=2EA043&width=650&lines=Cybersecurity+Student+%26+Offensive+Security+Learner;Focus%3A+Kali+Linux%2C+WSL%2C+Networking%2C+Ethical+Hacking;Active+on+OverTheWire+and+HackTheBox;CS+Student+at+UVAS+Lahore" alt="Typing SVG" />
-</p>
-
-First year Computer Science student at UVAS Lahore. Focused on Kali Linux, WSL environments, network security protocols, system administration, and offensive security labs.
+<h1 align="center">Muhammad Affaan Asif</h1>
 
 <p align="center">
-  <a href="https://gifs.alphacoders.com/gifs/view/221807">
-    <img src="https://gifdb.com/images/high/bleach-ichigo-kurosaki-dark-aura-221807.gif" width="100%" height="280" alt="Bleach Dynamic Shadows Anime GIF" />
-  </a>
+  Computer Science student in Lahore, Pakistan.<br>
+  Learning offensive security and AI red teaming, and building it all in public.
 </p>
 
-***
-
-### Cybersecurity Status and Tools
-
-<p align="left">
-  <a href="https://overthewire.org/wargames/bandit/">
-    <img src="https://img.shields.io/badge/OverTheWire_Bandit-34%2F34_Completed-2ea043?style=for-the-badge&logo=gnubash&logoColor=white" alt="OverTheWire Bandit Completed" />
-  </a>
+<p align="center">
+  <a href="https://affaanasif.vercel.app">Portfolio</a> &middot;
+  <a href="https://www.linkedin.com/in/muhammad-affaan-asif-994485258/">LinkedIn</a>
 </p>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Kali_Linux-555C6E?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/WSL2-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="WSL" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-</p>
+About
 
-***
+I am a first-year Computer Science student. I learn the fundamentals at university and push further on my own at home, with one long-term aim: a career in security at a top technology company, and graduate study in AI security after my bachelor's.
 
-### Core Technical Focus
+I use AI and 3D web technologies to bridge complex ideas and human-centered design, and I care about how systems fail as much as how they work.
 
-* Offensive Security and Ethical Hacking: Practicing exploit techniques, CTF challenges, privilege escalation, and lab targets on Hack The Box and OverTheWire.
-* Linux Administration and Scripting: Working inside Kali Linux and WSL for network analysis, system auditing, log review, and bash scripting.
-* Networking and Systems: Studying network routing, packet capture analysis, firewall policies, host monitoring, and protocol security.
+What I am working on now
 
-***
+Area	Where I am
+Current target	Command injection: how it works, and solving the related challenges
+Linux and systems	pwn.college, working through the Linux Luminarium dojo (about half done)
+Web security	Fundamentals of web application security
+Programming	CS50 and Python
+Math for ML	MIT linear algebra, single-variable and multivariable calculus
+Machine learning	Neural networks, built up from the basics
 
-### Projects
+Everything above feeds one goal: AI red teaming and the wider security field. The full two-year plan is on my portfolio.
 
-* Host Based Anomaly Detection System: C++ real time system monitoring tool built on Linux. Detects brute force attack attempts, flags unauthorized login activity, and generates automated alerts.
-* Archangel: Full stack agency site built using React, TypeScript, Express, and Tailwind CSS.
-* Project Hail Mary: 3D interactive graphics simulation built using pure math geometry, custom GLSL shaders, and spring physics in React and Three.js.
-* Geopoliticoo: Multi model analysis chatbot integrating Claude, GPT, and Gemini APIs.
+Projects
 
-***
+	•	Host-Based Anomaly Detection System (C++): real-time Linux monitoring that detects brute-force login attempts and flags unauthorized logins.
+	•	Archangel (React, TypeScript, Express, Tailwind CSS): a dark, cinematic full-stack site that acts as the digital command center for a remote software agency.
+	•	Project Hail Mary (React, Three.js, GLSL): a handcrafted 3D web experience built from mathematical geometry, with custom shaders and spring physics.
+	•	Geopoliticoo: a chatbot that integrates the Claude, GPT and Gemini APIs.
 
-### Certifications and Completed Courses
+Link each project above to its own repository once its README is ready.
 
-* Google Cybersecurity Certificate
-* Introduction to Cyber Security
-* CCNA by NetworkChuck
-* Linux For Hackers by NetworkChuck
-* Python for Hackers by NetworkChuck
-* CS50x Introduction to Computer Science Harvard
-* Python for Everybody
-* Google AI Essentials
-* AI Capabilities and Limitations by Anthropic
-* Claude 101 by Anthropic
+Security portfolio
 
-***
+I am publishing my labs, write-ups and notes in one place as I go: security-portfolio (see the pinned repositories). After I reach my goals, I will turn what I learned into free guides and research papers for people who do not know where to start.
 
-### Education
+Tools and languages
 
-* B.S. Computer Science: University of Veterinary and Animal Sciences (UVAS), Lahore, 2025 to 2029
-* GPA: 3.59 out of 4.00
-* Honors: Honhaar Scholarship Recipient Full Tuition Government of Punjab
-* Intermediate Computer Science: Government College University (GCU), Lahore, 2023 to 2025
-* Marks: 86 percent, WAPDA LESCO Funds Recipient
-* Language Proficiency: English IELTS 7.5 C1 Level, Urdu Native Speaker
+C++ C Python SQL TypeScript React Linux Kali Linux WSL Git
 
-***
+Certifications and courses
 
-### Contact
+	•	Google Cybersecurity Certificate
+	•	CCNA, Linux for Hackers and Python for Hackers (NetworkChuck)
+	•	CS50x (Harvard) and Python for Everybody
+	•	Google AI Essentials
+	•	Anthropic: AI Capabilities and Limitations, and Claude 101
 
-<p align="left">
-  <a href="mailto:affaan802@gmail.com">
-    <img src="https://img.shields.io/badge/Email-affaan802%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <img src="https://img.shields.io/badge/Location-Lahore%2C_Pakistan-005012?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-</p>
+Languages
+
+English (IELTS 7.5, C1) and Urdu (native).
