@@ -19,7 +19,9 @@ I study Computer Science and spend my time learning how systems are attacked and
 
 My goal is a career in security at a leading technology company, followed by graduate study in AI security.
 
-The outer fence in my reply uses three backticks and the inner console block does too, so on GitHub paste only the contents. If it looks broken, put the `## At a glance` heading and console line outside any fence, then the table, as GitHub shows below:
+Honhaar Scholarship recipient (full tuition, Government of Punjab). IELTS Academic 7.5 (C1).
+
+---
 
 ## At a glance
 
@@ -31,17 +33,12 @@ The outer fence in my reply uses three backticks and the inner console block doe
 | 02 | Wargames | OverTheWire Bandit | [DONE] |
 | 03 | Linux | Linux Luminarium (pwn.college) | [DONE] |
 | 04 | Labs | LabEx | [DONE] |
-| 05 | Course | {{exact course name}} | [DONE] |
-| 06 | Web security | PortSwigger Web Security Academy | [25%] |
-| 07 | Web security | Command injection and XSS | [RUNNING] |
-| 08 | Practice | Hack The Box | [RUNNING] |
-| 09 | Practice | TryHackMe | [RUNNING] |
-| 10 | AI | Neural networks | [RUNNING] |
-| 11 | Programming | Python (CS50P) | [RUNNING] |
-| 12 | English | IELTS Academic 7.5 (C1) | [DONE] |
-
-
-Honhaar Scholarship recipient (full tuition, Government of Punjab).
+| 05 | Web security | PortSwigger Web Security Academy | [25%] |
+| 06 | Web security | Command injection and XSS | [RUNNING] |
+| 07 | Practice | Hack The Box | [RUNNING] |
+| 08 | Practice | TryHackMe | [RUNNING] |
+| 09 | AI | Neural networks | [RUNNING] |
+| 10 | Programming | Python (CS50P) | [RUNNING] |
 
 ---
 
@@ -51,27 +48,31 @@ Honhaar Scholarship recipient (full tuition, Government of Punjab).
 
 Bandit is a beginner wargame played over SSH in a real Linux shell. Every level hides the password for the next one, so the only way forward is to understand the tools. It covered:
 
-- **Linux command line:** moving around, reading hidden and oddly named files, and searching with `find`, `grep`, `sort` and `uniq`
-- **Permissions:** users, groups, file ownership and setuid binaries
-- **Remote access:** SSH, including key-based login
-- **Encoding and compression:** base64, ROT13, hex dumps, `tar`, `gzip` and `bzip2`
-- **Networking:** `nc`, `openssl s_client` and port scanning with `nmap`
-- **Automation:** reading cron jobs and writing small shell scripts
-- **Git and restricted shells:** finding secrets in history and escaping limited environments
+- Linux command line: moving around, reading hidden and oddly named files, and searching with `find`, `grep`, `sort` and `uniq`
+- Permissions: users, groups, file ownership and setuid binaries
+- Remote access: SSH, including key-based login
+- Encoding and compression: base64, ROT13, hex dumps, `tar`, `gzip` and `bzip2`
+- Networking: `nc`, `openssl s_client` and port scanning with `nmap`
+- Automation: reading cron jobs and writing small shell scripts
+- Git and restricted shells: finding secrets in history and escaping limited environments
+
+### Linux Luminarium (pwn.college)
+
+The beginner dojo on pwn.college for the Linux command line. I finished it before returning to web security, because I needed a stronger Linux base to solve the command injection challenges properly.
 
 ### Courses and certificates
 
 | Course | What it taught me |
 |---|---|
-| **Google Cybersecurity Certificate** | Security fundamentals, risk and incident response, plus Linux, SQL and Python for security work |
-| **CCNA** (NetworkChuck) | Networking fundamentals: addressing, switching, routing and network services |
-| **Linux for Hackers** (NetworkChuck) | The Linux command line from a security point of view |
-| **Python for Hackers** (NetworkChuck) | Python scripting for security tasks |
-| **CS50x** (Harvard) | Computer science foundations: algorithms, memory, C, Python, SQL and the web |
-| **Python for Everybody** | Python basics: data structures, files and web data |
-| **Google AI Essentials** | Using AI tools effectively and responsibly |
-| **AI Capabilities and Limitations** (Anthropic) | What language models can and cannot do reliably |
-| **Claude 101** (Anthropic) | Working with a large language model in practice |
+| Google Cybersecurity Certificate | Security fundamentals, risk and incident response, plus Linux, SQL and Python for security work |
+| CCNA (NetworkChuck) | Networking fundamentals: addressing, switching, routing and network services |
+| Linux for Hackers (NetworkChuck) | The Linux command line from a security point of view |
+| Python for Hackers (NetworkChuck) | Python scripting for security tasks |
+| CS50x (Harvard) | Computer science foundations: algorithms, memory, C, Python, SQL and the web |
+| Python for Everybody | Python basics: data structures, files and web data |
+| Google AI Essentials | Using AI tools effectively and responsibly |
+| AI Capabilities and Limitations (Anthropic) | What language models can and cannot do reliably |
+| Claude 101 (Anthropic) | Working with a large language model in practice |
 
 ---
 
@@ -79,11 +80,11 @@ Bandit is a beginner wargame played over SSH in a real Linux shell. Every level 
 
 | Area | Where I am |
 |---|---|
-| **Linux and systems** | pwn.college, Linux Luminarium dojo (about half done) |
-| **Web security** | Web application security fundamentals, with command injection as my current target |
-| **Math for machine learning** | MIT linear algebra, single-variable calculus and multivariable calculus |
-| **Machine learning** | Neural networks, built up from the basics |
-| **Programming** | CS50 and Python, going deeper |
+| Web security | PortSwigger Web Security Academy (about 25% done), plus command injection and XSS |
+| Practice platforms | Hack The Box and TryHackMe |
+| Programming | CS50P (lectures 0 to 3 done) and Python in general |
+| Machine learning | Neural networks, built up from the basics |
+| Math for machine learning | MIT linear algebra, single-variable calculus and multivariable calculus |
 
 ## Next
 
