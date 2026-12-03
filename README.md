@@ -2,7 +2,9 @@
 
 # Muhammad Affaan Asif
 
-**Computer Science student &middot; Offensive security &middot; AI red teaming**
+I like to learn how AI systems work, and how to break them.
+
+Computer Science student &middot; Offensive security &middot; AI red teaming
 
 Lahore, Pakistan
 
@@ -11,88 +13,111 @@ Lahore, Pakistan
 
 </div>
 
----
+```console
+root@affaan:~# whoami
+affaan
 
-## About
-
-I study Computer Science and spend my time learning how systems are attacked and defended. I learn by doing: wargames, labs and courses first, then I write down what I understood.
-
-My goal is a career in security at a leading technology company, followed by graduate study in AI security.
-
-Honhaar Scholarship recipient (full tuition, Government of Punjab). IELTS Academic 7.5 (C1).
-
----
-
-## At a glance
-
-`root@affaan:~# ./progress --all`
-
-| ID | Area | Platform or course | Status |
-|----|------|--------------------|--------|
-| 01 | Courses | 9 courses and certificates | [DONE] |
-| 02 | Wargames | OverTheWire Bandit | [DONE] |
-| 03 | Linux | Linux Luminarium (pwn.college) | [DONE] |
-| 04 | Labs | LabEx | [DONE] |
-| 05 | Web security | PortSwigger Web Security Academy | [25%] |
-| 06 | Web security | Command injection and XSS | [RUNNING] |
-| 07 | Practice | Hack The Box | [RUNNING] |
-| 08 | Practice | TryHackMe | [RUNNING] |
-| 09 | AI | Neural networks | [RUNNING] |
-| 10 | Programming | Python (CS50P) | [RUNNING] |
+root@affaan:~# cat mission.txt
+Learn how systems are attacked. Then learn how AI systems are attacked.
+Write down what I understood. Build things.
+```
 
 ---
 
-## Completed
+## ./about
 
-### OverTheWire: Bandit
+I'm a Computer Science student and researcher in Lahore. I use AI and 3D web technology to connect hard theoretical physics with human-centred design, and I'm a cybersecurity advocate. I learn the fundamentals at university and push further on my own at home, with a focus on AI security and red teaming.
 
-Bandit is a beginner wargame played over SSH in a real Linux shell. Every level hides the password for the next one, so the only way forward is to understand the tools. It covered:
-
-- Linux command line: moving around, reading hidden and oddly named files, and searching with `find`, `grep`, `sort` and `uniq`
-- Permissions: users, groups, file ownership and setuid binaries
-- Remote access: SSH, including key-based login
-- Encoding and compression: base64, ROT13, hex dumps, `tar`, `gzip` and `bzip2`
-- Networking: `nc`, `openssl s_client` and port scanning with `nmap`
-- Automation: reading cron jobs and writing small shell scripts
-- Git and restricted shells: finding secrets in history and escaping limited environments
-
-### Linux Luminarium (pwn.college)
-
-The beginner dojo on pwn.college for the Linux command line. I finished it before returning to web security, because I needed a stronger Linux base to solve the command injection challenges properly.
-
-### Courses and certificates
-
-| Course | What it taught me |
-|---|---|
-| Google Cybersecurity Certificate | Security fundamentals, risk and incident response, plus Linux, SQL and Python for security work |
-| CCNA (NetworkChuck) | Networking fundamentals: addressing, switching, routing and network services |
-| Linux for Hackers (NetworkChuck) | The Linux command line from a security point of view |
-| Python for Hackers (NetworkChuck) | Python scripting for security tasks |
-| CS50x (Harvard) | Computer science foundations: algorithms, memory, C, Python, SQL and the web |
-| Python for Everybody | Python basics: data structures, files and web data |
-| Google AI Essentials | Using AI tools effectively and responsibly |
-| AI Capabilities and Limitations (Anthropic) | What language models can and cannot do reliably |
-| Claude 101 (Anthropic) | Working with a large language model in practice |
+I started my BS in 2025 and graduate in 2029. English: IELTS Academic 7.5 (C1). Urdu: native.
 
 ---
 
-## In progress
+## ./education
 
-| Area | Where I am |
-|---|---|
-| Web security | PortSwigger Web Security Academy (about 25% done), plus command injection and XSS |
-| Practice platforms | Hack The Box and TryHackMe |
-| Programming | CS50P (lectures 0 to 3 done) and Python in general |
-| Machine learning | Neural networks, built up from the basics |
-| Math for machine learning | MIT linear algebra, single-variable calculus and multivariable calculus |
+- **2025 to now, BS Computer Science, UVAS Lahore.** I'm learning the basics at university and going further at home. Expected 2029.
+- **2023 to 2025, Intermediate in Computer Science, Government College University (GCU) Lahore.** Mathematics, Physics and Computer Science. Grade: 86%.
+- **2021 to 2023, Matriculation in Science, Freedom Grammar School, Lahore.** Mathematics, Physics and Biology. Grade: 91%.
 
-## Next
+## ./scholarships
 
-Publish my notes and write-ups, then continue toward AI red teaming. The full two-year plan is on my [portfolio](https://affaanasif.vercel.app).
+I've been on a scholarship at every stage of my education.
+
+- Honhaar Scholarship, Government of Punjab: full tuition for my BS in Computer Science (2025 to now).
+- WAPDA LESCO Funds: 90% tuition coverage through my Intermediate at GCU Lahore (2023 to 2025).
+- WAPDA LESCO Funds: 100% tuition coverage through Matriculation at Freedom Grammar School (2021 to 2023).
 
 ---
 
-## Tools and languages
+## ./where-this-is-going
+
+```console
+root@affaan:~# cat goals.txt
+```
+
+I'm doing all of this to earn a role at a top technology company and, after my bachelor's, a place for graduate study at MIT or Harvard. These are targets I'm working toward, not claims. The two-year plan behind them is on my [portfolio](https://affaanasif.vercel.app), from this foundation to graduate applications in December 2028.
+
+---
+
+## ./currently-learning
+
+```console
+root@affaan:~# cat learning.log
+```
+
+I'm learning several things at once, and each one feeds a specific target. For now that target is command injection, and after that the path continues to AI red teaming and the wider security field.
+
+**Code foundations.** I need to read code, write scripts and think like a program. I started with CS50x and Python for Everybody and I'm now going through CS50P to get properly fluent in Python (lectures 0 to 3 done).
+
+**Linux and systems.** Command injection runs inside a shell, so I need to know the shell well. I finished OverTheWire Bandit and the Linux Luminarium on pwn.college. I'm continuing with pwn.college's other Linux dojos.
+
+**Web.** I want to see how user input travels from a page into a command on a server. I'm working through PortSwigger's Web Security Academy (about 25%), pwn.college's web dojo, Hack The Box and TryHackMe. I've done the path traversal labs, and command injection and XSS are in progress.
+
+**Math and machine learning.** This is the base for the AI side. I'm studying MIT's linear algebra, single-variable calculus and multivariable calculus, and neural networks built up from the basics.
+
+---
+
+## ./completed
+
+```console
+root@affaan:~# cat completed.log
+```
+
+**OverTheWire Bandit.** A beginner wargame played over SSH in a real Linux shell, where each level's password unlocks the next. It covered file searching with `find` and `grep`, permissions and setuid binaries, SSH keys, encodings and compression (base64, hex, `tar`, `gzip`, `bzip2`), networking with `nc`, `openssl` and `nmap`, cron jobs, small shell scripts, and finding secrets in Git history.
+
+**Linux Luminarium (pwn.college).** The beginner dojo for the Linux command line. I did it before going back to web security because I couldn't solve the command injection challenges without a stronger shell foundation.
+
+**LabEx labs.** Browser-based hands-on labs.
+
+### Courses and certifications
+
+- Google Cybersecurity Certificate: security fundamentals, risk and incident response, plus Linux, SQL and Python for security work
+- CS50x, Harvard: algorithms, memory, C, Python, SQL and the web
+- Python for Everybody, University of Michigan: data structures, files and web data
+- Introduction to Cyber Security, Cisco Networking Academy
+- Google AI Essentials: using AI tools effectively and responsibly
+- CCNA, NetworkChuck: addressing, switching, routing and network services
+- Linux for Hackers, NetworkChuck: the command line from a security point of view
+- Python for Hackers, NetworkChuck: Python scripting for security tasks
+- AI Capabilities and Limitations, Anthropic: what language models can and cannot do reliably
+- Claude 101, Anthropic: working with a large language model in practice
+
+There are many more courses and I'm still learning, so this list keeps growing.
+
+---
+
+## ./skills
+
+```console
+root@affaan:~# cat skills.txt
+```
+
+**Languages: Python, C++, C, SQL.** Python for scripting, API integration and security tooling. C and C++ for systems-level work on Linux. SQL for working with data and for understanding injection flaws.
+
+**AI and LLM: prompt engineering, Claude, GPT and Gemini APIs, Google AI Studio.** Building with several model APIs, designing prompts to steer and test model behaviour, and studying how these systems fail, which is where AI security starts.
+
+**Cybersecurity: Linux, host-based intrusion detection, system monitoring.** Detecting suspicious activity on Linux hosts, plus hands-on exploitation and web security practice through pwn.college. My current focus is command injection.
+
+**Tools: VS Code, GitHub, Claude Code, Photoshop, Canva.** Development and version control with VS Code and GitHub, AI-assisted coding with Claude Code, and visual design with Photoshop and Canva.
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
@@ -101,3 +126,46 @@ Publish my notes and write-ups, then continue toward AI red teaming. The full tw
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+## ./projects
+
+```console
+root@affaan:~# ls projects/
+```
+
+- `root-rank`: a hacking challenge website with a global leaderboard. About 1,200 challenges planned and roughly 10% built.
+- `geopoliticoo`: a chatbot that combines answers from Claude, GPT and Gemini into one balanced geopolitical analysis. In progress.
+- `archangel`: a dark-brutalist website for my software agency, built with React, TypeScript, Three.js, Express and a Gemini backend.
+- `hail-mary`: a 3D web simulation built from pure geometry and maths, with no pre-made models, custom GLSL shaders and a live Gemini assistant.
+- `host-anomaly`: a C++ tool for Linux that spots brute-force logins and raises an alert when a threshold is passed, tested on simulated attacks.
+
+---
+
+## ./research
+
+```console
+root@affaan:~# cat research.txt
+```
+
+**Now.** I'm building a security portfolio. Everything I learn and build gets pushed to GitHub as I go, so the whole journey is visible and reproducible.
+
+**Next.** After I reach my goal, I'll publish what I've learned as research papers and learning guides for people who want to enter this field but don't know how to start, what to learn next or where to find free resources. The aim is a clear path from the first step to the last, using free material only.
+
+---
+
+## ./community
+
+For four years (2021 to 2025) I moderated and organised events for a gaming network. I led more than 50 moderators across 10 to 20 communities and ran more than 20 tournaments. At GCU Lahore I was on the production team of the SIAT society from 2023 to 2025, making posters and branding and managing the stage at university events.
+
+---
+
+## ./contact
+
+```console
+root@affaan:~# contact --list
+email     affaan802@gmail.com
+linkedin  linkedin.com/in/muhammad-affaan-asif-994485258
+web       affaanasif.vercel.app
+```
