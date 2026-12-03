@@ -21,9 +21,24 @@ My goal is a career in security at a leading technology company, followed by gra
 
 ## At a glance
 
-| Courses and certificates | Wargames | GPA | English |
-|:---:|:---:|:---:|:---:|
-| **9** completed | **OverTheWire Bandit** completed | **3.59 / 4.00** | **IELTS 7.5** (C1) |
+## At a glance
+
+| | |
+|---|---|
+| Courses and certificates | 9 completed |
+| Wargames | OverTheWire Bandit completed |
+| English | IELTS 7.5 (C1) |
+
+**Completed**
+- Linux Luminarium (pwn.college)
+- LabEx labs
+- {{Badnit coursewire: exact name}}
+- HackerRank
+
+**In progress**
+- Command injection and XSS
+- Neural networks
+- Python (CS50P)
 
 Honhaar Scholarship recipient (full tuition, Government of Punjab).
 
