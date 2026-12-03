@@ -23,18 +23,20 @@ My goal is a career in security at a leading technology company, followed by gra
 
 ## At a glance
 
-| Area | What | Status |
-|---|---|---|
-| Courses and certificates | 9 courses and certificates | Completed |
-| Wargames | OverTheWire Bandit | Completed |
-| Linux | Linux Luminarium (pwn.college) | Completed |
-| Labs | LabEx labs | Completed |
-| Course | {{exact course name}} | Completed |
-| Practice | HackerRank ({{what you finished}}) | Completed |
-| Web security | Command injection and XSS | In progress |
-| AI | Neural networks | In progress |
-| Programming | Python (CS50P) | In progress |
-| English | IELTS Academic 7.5 (C1) | Done |
+| Area | Platform or course | What it covers | Status |
+|---|---|---|---|
+| Courses and certificates | 9 courses and certificates | See the Certificates section below | ✅ Completed |
+| Wargames | OverTheWire Bandit | Linux command line and basic security puzzles | ✅ Completed |
+| Linux | Linux Luminarium (pwn.college) | Linux command line and shell fundamentals | ✅ Completed |
+| Labs | LabEx | Hands-on guided labs in a browser | ✅ Completed |
+| Course | {{exact course name}} | {{what it covers}} | ✅ Completed |
+| Web security | PortSwigger Web Security Academy | Web vulnerabilities such as SQL injection, XSS and access control | 🔄 25% done |
+| Web security | pwn.college web security: command injection and XSS | Injection bugs and cross-site scripting | 🔄 In progress |
+| Practice platforms | Hack The Box | Hacking machines and challenges | 🔄 In progress |
+| Practice platforms | TryHackMe | Guided rooms for security skills | 🔄 In progress |
+| AI | Neural networks | How neural networks learn, starting with 3Blue1Brown | 🔄 In progress |
+| Programming | Python with CS50P | Harvard's Python course | 🔄 In progress |
+| English | IELTS Academic 7.5 (C1) | Professional proficiency | ✅ Done |
 
 Honhaar Scholarship recipient (full tuition, Government of Punjab).
 
