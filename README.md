@@ -19,24 +19,27 @@ I study Computer Science and spend my time learning how systems are attacked and
 
 My goal is a career in security at a leading technology company, followed by graduate study in AI security.
 
-## At a glance
+The outer fence in my reply uses three backticks and the inner console block does too, so on GitHub paste only the contents. If it looks broken, put the `## At a glance` heading and console line outside any fence, then the table, as GitHub shows below:
 
 ## At a glance
 
-| Area | Platform or course | What it covers | Status |
-|---|---|---|---|
-| Courses and certificates | 9 courses and certificates | See the Certificates section below | ✅ Completed |
-| Wargames | OverTheWire Bandit | Linux command line and basic security puzzles | ✅ Completed |
-| Linux | Linux Luminarium (pwn.college) | Linux command line and shell fundamentals | ✅ Completed |
-| Labs | LabEx | Hands-on guided labs in a browser | ✅ Completed |
-| Course | {{exact course name}} | {{what it covers}} | ✅ Completed |
-| Web security | PortSwigger Web Security Academy | Web vulnerabilities such as SQL injection, XSS and access control | 🔄 25% done |
-| Web security | pwn.college web security: command injection and XSS | Injection bugs and cross-site scripting | 🔄 In progress |
-| Practice platforms | Hack The Box | Hacking machines and challenges | 🔄 In progress |
-| Practice platforms | TryHackMe | Guided rooms for security skills | 🔄 In progress |
-| AI | Neural networks | How neural networks learn, starting with 3Blue1Brown | 🔄 In progress |
-| Programming | Python with CS50P | Harvard's Python course | 🔄 In progress |
-| English | IELTS Academic 7.5 (C1) | Professional proficiency | ✅ Done |
+`root@affaan:~# ./progress --all`
+
+| ID | Area | Platform or course | Status |
+|----|------|--------------------|--------|
+| 01 | Courses | 9 courses and certificates | [DONE] |
+| 02 | Wargames | OverTheWire Bandit | [DONE] |
+| 03 | Linux | Linux Luminarium (pwn.college) | [DONE] |
+| 04 | Labs | LabEx | [DONE] |
+| 05 | Course | {{exact course name}} | [DONE] |
+| 06 | Web security | PortSwigger Web Security Academy | [25%] |
+| 07 | Web security | Command injection and XSS | [RUNNING] |
+| 08 | Practice | Hack The Box | [RUNNING] |
+| 09 | Practice | TryHackMe | [RUNNING] |
+| 10 | AI | Neural networks | [RUNNING] |
+| 11 | Programming | Python (CS50P) | [RUNNING] |
+| 12 | English | IELTS Academic 7.5 (C1) | [DONE] |
+
 
 Honhaar Scholarship recipient (full tuition, Government of Punjab).
 
