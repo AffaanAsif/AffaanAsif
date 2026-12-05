@@ -131,6 +131,7 @@ root@affaan:~# cat skills.txt
 
 ## ./projects
 
+
 ```console
 root@affaan:~# ls projects/
 ```
@@ -140,6 +141,7 @@ root@affaan:~# ls projects/
 - `archangel`: a dark-brutalist website for my software agency, built with React, TypeScript, Three.js, Express and a Gemini backend.
 - `hail-mary`: a 3D web simulation built from pure geometry and maths, with no pre-made models, custom GLSL shaders and a live Gemini assistant.
 - `host-anomaly`: a C++ tool for Linux that spots brute-force logins and raises an alert when a threshold is passed, tested on simulated attacks.
+- `geekstube`: a learning-video platform with 24,480 curated tutorials and 1,287 full courses from YouTube, PeerTube and Internet Archive, ranked automatically by views, likes and course quality. It has search and roadmaps, built with Next.js, FastAPI and SQLite, live at geekstube.tech.
 
 ---
 
